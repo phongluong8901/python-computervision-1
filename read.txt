@@ -1,0 +1,7 @@
+-- docs
+https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker?hl=vi
+
+-- install
+pip install opencv-python
+
+pip install -r requirements.txt
